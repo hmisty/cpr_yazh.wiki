@@ -1,4 +1,3 @@
-# cpr_yazh
 Critique of Pure Reason - Yet Another Zhong (Chinese) translation
 《纯粹理性批判》新中译
 
@@ -11,6 +10,9 @@ Critique of Pure Reason - Yet Another Zhong (Chinese) translation
 因为译者的德文尚未入门，所以该译本暂以古登堡计划所提供的J.M.D. Meiklejohn的英译本为蓝本，待日后译者学习德文后，再以德文原版进行校正。
 
 译文中会对段落进行标记，其页码对应于iBooks软件中的英译本页码。
+
+[目录](ToC)
+[词汇表](Glossary)
 
 ## 目录
 1781年第一版序 2
