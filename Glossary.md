@@ -1,0 +1,53 @@
+## 词汇表
+
+- 调整原则 regulative principle
+- 解决方案 solution
+- 批判性的 critical
+- 唯心主义 idealism
+- 原型 ideal
+- 幻象 illusory appearance
+- 怀疑论 sceptical exposition
+- 宇宙级的 cosmological
+- 有趣性质 interest
+- 不相容性 antithetic
+- 悖论，二律背反 antinomy
+- 诡辩 paralogism
+- 概念 idea: I have no idea of it. 我对它没概念。
+- 现象 phenomena
+- 本质 noumena
+- 体系 system
+- 系统性的 systematic
+- 表述 representation
+- 模式 schema
+- 模式化 schematism
+- 原则 principle
+- 纯粹，纯 pure
+- 客体，客观对象 object
+- 范畴 category
+- 感官的 sensuous
+- 感觉 sense
+- 知觉 cognition
+- 直觉 intuition
+- 多样化的 manifold
+- 整体性 unity
+- 知觉 apperception: self-consciousness
+- 自我意识 self-consciousness
+- 活动 exercise
+- 先验的 a priori
+- 理性 reason
+- 理解力 understanding
+- 认识 cognition
+- 判断 judgement
+- 判断力 faculty of judgement
+- 分析的 analytical
+- 综合的 synthetical
+- 分析法 analytic
+- 辩证法 dialectic
+- 普遍的 universal
+- 构想 idea and division: 想法和构成 = 构想 
+- 要素 element
+- 超越的，超验的 transcendental: transcendental number 超越数
+- 超感 transcendental aesthetic
+- 超逻辑 transcendental logic
+- 感性 aesthetic: aesthetic = a- + esthetic (来自于希腊动词 aísthesthai 意为 perceive 感知). 这个意思在 anaesthetic (麻醉)中也有体现，其字面意思without feeling 无感。
+- 逻辑 logic
